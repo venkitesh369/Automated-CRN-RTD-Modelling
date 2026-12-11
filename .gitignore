@@ -1,0 +1,12 @@
+*.asv
+*.m~
+*.fig
+~$*
+Thumbs.db
+mostr_data.mat
+analysis.m
+crn_*.m
+cstr_dz.m
+make_*.m
+optimization.m
+rtd*.m
